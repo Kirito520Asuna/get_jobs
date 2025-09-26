@@ -36,6 +36,6 @@ merge_prs.log
 ### Mac OS ###
 .DS_Store
 cookie.json
-.env
+#.env
 chromedriver
 *.jpg
